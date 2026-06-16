@@ -1,0 +1,9 @@
+fastapi==0.115.12
+uvicorn==0.34.3
+psycopg2-binary==2.9.12
+pandas==2.3.3
+numpy==2.3.5
+scikit-learn==1.7.2
+shap==0.52.0
+joblib==1.5.2
+pydantic==2.11.7
